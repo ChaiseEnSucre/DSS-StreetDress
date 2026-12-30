@@ -2,6 +2,10 @@
 
 Doujin Shop Simulator mod (BepInEx 5) that dresses up the street around the shop.
 
+![The street at night](night.png)
+
+![Windows, vapour and starry sky](windows.png)
+
 ## What it adds
 - Street details: air conditioners, pipes, power cables, bins, crates, stools, rooftop rails
 - Framed windows in relief on the street buildings
