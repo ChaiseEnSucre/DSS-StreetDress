@@ -1,0 +1,16 @@
+bin/
+obj/
+dist/
+*.user
+.vs/
+UnityShader/Library/
+UnityShader/Temp/
+UnityShader/Logs/
+UnityShader/UserSettings/
+UnityShader/Bundles/
+UnityShader/*.log
+UnityShader/*.csproj
+UnityShader/*.sln
+UnityShader/*.slnx
+# Never commit game files or game code
+*.dll
